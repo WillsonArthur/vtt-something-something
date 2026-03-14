@@ -1,0 +1,21 @@
+{
+	"ignores": [
+		"@biomejs/biome",
+		"@commitlint/cli",
+		"@commitlint/config-conventional",
+		"postcss",
+		"@tailwindcss/postcss",
+		"tailwindcss",
+		"tw-animate-css",
+		"@testing-library/jest-dom",
+		"@testing-library/react",
+		"class-variance-authority",
+		"lucide-react",
+		"radix-ui",
+		"zod",
+		"zustand",
+		"@types/react-dom"
+	],
+	"skip-missing": false,
+	"ignore-patterns": ".next,node_modules,build,dist,coverage,*.log,next-env.d.ts"
+}

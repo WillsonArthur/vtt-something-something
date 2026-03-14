@@ -1,0 +1,19 @@
+# Lefthook - Git hooks (https://lefthook.dev)
+# pre-commit: lint-staged (Biome) + typecheck + knip + depcheck
+# commit-msg: commitlint (conventional commits)
+
+pre-commit:
+  commands:
+    lint-staged:
+      run: bun run lint-staged
+    typecheck:
+      run: bun run typecheck
+    knip:
+      run: bun run knip
+    depcheck:
+      run: bun run depcheck
+
+commit-msg:
+  commands:
+    commitlint:
+      run: bunx commitlint --edit {1}

@@ -1,0 +1,31 @@
+{
+	"$schema": "https://unpkg.com/knip@5/schema.json",
+	"entry": ["app/**/*.{ts,tsx}"],
+	"project": [
+		"app/**/*.{ts,tsx}",
+		"components/**/*.{ts,tsx}",
+		"lib/**/*.ts",
+		"stores/**/*.ts",
+		"hooks/**/*.ts",
+		"types/**/*.ts",
+		"*.config.{ts,mjs,mts}"
+	],
+	"ignoreFiles": [
+		"components/ui/avatar.tsx",
+		"components/ui/card.tsx",
+		"components/ui/separator.tsx",
+		"stores/character-store.ts"
+	],
+	"ignoreIssues": {
+		"**/*": ["exports", "types"]
+	},
+	"treatConfigHintsAsErrors": false,
+	"ignoreDependencies": [
+		"tailwindcss",
+		"tw-animate-css",
+		"@testing-library/jest-dom",
+		"@testing-library/react",
+		"zod",
+		"@vitest/coverage-v8"
+	]
+}
